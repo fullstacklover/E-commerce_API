@@ -1,0 +1,26 @@
+
+
+
+
+spring:
+  datasource:
+    url: ${TEST_DB_URL}
+    username: ${TEST_DB_USERNAME}
+    password: ${TEST_DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+
+app:
+  jwt:
+    
+    secret-base64: dGVzdC1vbmx5LXNlY3JldC1rZXktZm9yLWp3dC1zaWduaW5nLTMyK2J5dGVzIQ==
+    ttl-seconds: 2
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

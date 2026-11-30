@@ -1,0 +1,15 @@
+
+
+
+
+
+
+
+
+
+app:
+  bootstrap:
+    enabled: true
+    admin-name: ${BOOTSTRAP_ADMIN_NAME}
+    admin-email: ${BOOTSTRAP_ADMIN_EMAIL}
+    admin-password: ${BOOTSTRAP_ADMIN_PASSWORD}
