@@ -1,10 +1,10 @@
 package com.ept.ecommerce.integration;
 
-import com.ept.ecommerce.entity.Product;
-import com.ept.ecommerce.entity.Role;
-import com.ept.ecommerce.entity.User;
-import com.ept.ecommerce.repository.ProductRepository;
-import com.ept.ecommerce.repository.UserRepository;
+import com.ecommerce.entity.Product;
+import com.ecommerce.entity.Role;
+import com.ecommerce.entity.User;
+import com.ecommerce.repository.ProductRepository;
+import com.ecommerce.repository.UserRepository;
 import jakarta.persistence.EntityManager;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
